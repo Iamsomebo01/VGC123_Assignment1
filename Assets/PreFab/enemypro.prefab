@@ -135,7 +135,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Projectile
   lifetime: 5
-  initVelocity: {x: 0, y: 0}
+  faction: 1
+  damage: 1
 --- !u!58 &3649373630028458565
 CircleCollider2D:
   m_ObjectHideFlags: 0
